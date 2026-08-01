@@ -37,7 +37,7 @@ function CanvasContent() {
 
   // --- Context Menus ---
   const onPaneContextMenu = useCallback(
-    (event: React.MouseEvent) => {
+    (event: React.MouseEvent | MouseEvent) => {
       event.preventDefault();
       const flowPos = screenToFlowPosition({ x: event.clientX, y: event.clientY });
       setMenu({ type: 'pane', x: event.clientX, y: event.clientY, flowX: flowPos.x, flowY: flowPos.y });
